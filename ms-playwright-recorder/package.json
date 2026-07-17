@@ -1,0 +1,30 @@
+{
+  "name": "ms-playwright-recorder",
+  "version": "1.0.0",
+  "description": "MeterSphere 3.6.7 集成 Playwright 录制脚本工具：录制 UI 脚本与网络流量，导出 HAR/Postman/JMX 供平台导入",
+  "type": "module",
+  "bin": {
+    "ms-pw": "./bin/ms-pw.js"
+  },
+  "scripts": {
+    "record": "node ./bin/ms-pw.js record",
+    "export": "node ./bin/ms-pw.js export",
+    "test": "node --test test/**/*.test.js",
+    "postinstall": "npx playwright install chromium || true"
+  },
+  "keywords": [
+    "metersphere",
+    "playwright",
+    "codegen",
+    "har",
+    "jmeter",
+    "postman"
+  ],
+  "license": "Apache-2.0",
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "playwright": "^1.49.0"
+  }
+}

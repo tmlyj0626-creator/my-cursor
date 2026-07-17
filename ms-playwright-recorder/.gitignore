@@ -1,0 +1,5 @@
+node_modules/
+recordings/
+*.raw.har
+.DS_Store
+npm-debug.log*
